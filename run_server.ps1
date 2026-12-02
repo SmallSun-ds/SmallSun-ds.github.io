@@ -15,4 +15,13 @@ $env:PATH = "$rubyDir\bin;$rubyDir\msys64\ucrt64\bin;$env:PATH"
 
 Set-Location -LiteralPath $PSScriptRoot
 
+# Check whether port 4000 is already taken by an old Jekyll process
+$inUse = netstat -ano | Select-String -Pattern ":4000\s+.*LISTENING"
+if ($inUse) {
+    Write-Host "[ERROR] Port 4000 is already in use. An old Jekyll process is probably still running."
+    Write-Host "Press Ctrl+C in the old window, or end ruby.exe in Task Manager, then try again."
+    Write-Host $inUse
+    exit 1
+}
+
 & "$rubyDir\bin\bundle.bat" exec jekyll serve --livereload --host 127.0.0.1 --port 4000

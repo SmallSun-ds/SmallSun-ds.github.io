@@ -14,6 +14,15 @@ set "PATH=%RUBYDIR%\bin;%RUBYDIR%\msys64\ucrt64\bin;%PATH%"
 
 cd /d "%~dp0"
 
+rem 检查 4000 端口是否已被旧的 Jekyll 进程占用
+netstat -ano | findstr /r /c:":4000 .*LISTENING" >nul
+if %ERRORLEVEL% == 0 (
+    echo [错误] 端口 4000 已被占用，通常是有旧的 Jekyll 没关掉。
+    echo 请在原来的窗口按 Ctrl+C，或在任务管理器结束 ruby.exe 后重试。
+    pause
+    exit /b 1
+)
+
 echo 正在启动 Jekyll，稍等几秒后浏览器打开 http://127.0.0.1:4000
 echo 按 Ctrl+C 停止服务
 echo.
