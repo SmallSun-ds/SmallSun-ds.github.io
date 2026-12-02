@@ -22,7 +22,7 @@ redirect_from:
 
 我的研究主要集中在大模型评估、医疗多智能体以及网页数据提取。以下是我的论文集
 
-My research interests mainly lie in Model Post-Training (current focus) and Trustworthy AI. I have published 5+ papers <a href='https://scholar.google.com/citations?user=Tyk8UuwAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a> at the top international AI conferences and journals such as ACL, KDD, AAAI, KBS and ESWA. 
+My research interests mainly lie in Model Post-Training (current focus) and Trustworthy AI. I have published 5+ papers <a href='https://scholar.google.com/citations?user=0TCajLwAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a> at the top international AI conferences and journals such as ACL, KDD, AAAI, KBS and ESWA. 
 
 # 🔥 News
 

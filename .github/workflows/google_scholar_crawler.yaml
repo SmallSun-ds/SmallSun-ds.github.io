@@ -1,33 +1,48 @@
 name: Get Citation Data
 
-on: 
- page_build: 
- schedule:
-  - cron:  '0 17 * * 1,4,0'
+on:
+  page_build:
+  schedule:
+    # 每周一、周四、周日 17:00 UTC（北京时间次日 01:00）
+    - cron: '0 17 * * 1,4,0'
+  # 允许在 Actions 页面手动点 Run workflow
+  workflow_dispatch:
+
+# 用 GITHUB_TOKEN 推送到 google-scholar-stats 分支，需要写权限
+permissions:
+  contents: write
 
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v2
-    - name: Install Reqs
-      run: |
-        sudo apt-get install python3-setuptools
-    - name: Run
-      run: |
-        cd ./google_scholar_crawler
-        pip3 install -r requirements.txt
-        python3 main.py
-        if [ -d "./results" ]; then
-          cd ./results
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Reqs
+        run: |
+          cd ./google_scholar_crawler
+          pip3 install -r requirements.txt
+
+      - name: Run crawler
+        env:
+          # 优先用仓库 Secret：Settings -> Secrets and variables -> Actions -> GOOGLE_SCHOLAR_ID
+          # 未配置时回落到下面的默认值（Scholar ID 本身是公开信息）
+          GOOGLE_SCHOLAR_ID: ${{ secrets.GOOGLE_SCHOLAR_ID || '0TCajLwAAAAJ' }}
+        run: |
+          cd ./google_scholar_crawler
+          python3 main.py
+
+      - name: Push results to google-scholar-stats branch
+        run: |
+          cd ./google_scholar_crawler/results
           git init
           git config --local user.name "${GITHUB_ACTOR}"
+          git config --local user.email "${GITHUB_ACTOR}@users.noreply.github.com"
           export remote_repo="https://${GITHUB_ACTOR}:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git"
           git add *.json
           git commit -m "Updated Citation Data"
           git push "${remote_repo}" HEAD:google-scholar-stats --force
-        else
-          echo "results directory does not exist, skipping commit and push"
-        fi
-      env: 
-        GOOGLE_SCHOLAR_ID: ${{ secrets.GOOGLE_SCHOLAR_ID }}
