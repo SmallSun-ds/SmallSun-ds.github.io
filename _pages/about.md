@@ -18,9 +18,9 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-My name is Yue Li (李越). I am currently a master's student at the School of Computer Science and Technology, [East China Normal University](https://www.ecnu.edu.cn/), under the supervision of Professor [Linlin Wang](https://scholar.google.com/citations?user=AeLAUE4AAAAJ&hl=zh-CN). My primary collaborator, Dr. [Xin Yi](https://scholar.google.com/citations?user=WZ2FVkcAAAAJ&hl=zh-CN), provides me with invaluable guidance and support throughout my studies. Prior to this, I earned my BEng degree from [Xiangtan University](https://www.xtu.edu.cn/), where I was mentored by Associate Professor [Xuan Lin](https://scholar.google.com/citations?hl=zh-CN&user=8B0t8AYAAAAJ).
+我是[华东师范大学](https://www.ecnu.edu.cn/)计算机科学与技术学院的一名硕士研究生，师从[王琳琳](https://scholar.google.com/citations?user=AeLAUE4AAAAJ)研究员。在此之前，我于[北京林业大学](https://www.bjfu.edu.cn/index.htm)获得工学学士学位，本科期间曾师从[李冬梅](https://it.bjfu.edu.cn/szdw/szgk/js/372783.html)教授。
 
-In 2026, I completed a series of industry internships across Shanghai and Hangzhou. I began at the Shanghai Artificial Intelligence Laboratory on the Xuhui West Bund, where I enjoyed a comfortable, memorable, and truly wonderful few months with a supportive mentor and team. I then joined Ant Group in Hangzhou, where I was surrounded by a friendly team and a rich technical atmosphere. In early September 2026, I relocated to Ant Group's Lujiazui office in Shanghai, and closed this chapter at the end of the month.
+我的研究主要集中在大模型评估、医疗多智能体以及网页数据提取。以下是我的论文集
 
 My research interests mainly lie in Model Post-Training (current focus) and Trustworthy AI. I have published 5+ papers <a href='https://scholar.google.com/citations?user=Tyk8UuwAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a> at the top international AI conferences and journals such as ACL, KDD, AAAI, KBS and ESWA. 
 

@@ -9,7 +9,10 @@ source "https://rubygems.org"
 # This will help ensure the proper Jekyll version is running.
 # Happy Jekylling!
 
-gem "github-pages", group: :jekyll_plugins
+# 本地预览不走 github-pages 元包：它把 jekyll 死锁在 3.9.0，而 3.9.0 在 Ruby 3.3 上
+# 会触发 Logger 兼容错误（undefined method '[]' for nil）。GitHub Pages 侧用自己的
+# Jekyll 3.9.x 构建，与本仓库 Gemfile 无关，因此本地用 3.9.5 即可。
+gem "jekyll", "~> 3.9.5"
 
 # If you want to use Jekyll native, uncomment the line below.
 # To upgrade, run `bundle update`.
@@ -27,10 +30,24 @@ gem "webrick", "~> 1.8"
 # 1.16 起官方提供 x64-mingw-ucrt 预编译包，直接跳过编译
 gem "nokogiri", ">= 1.16.0"
 
+# Windows 上 Jekyll 设置 timezone 时需要 tzinfo，tzinfo 2.x 还需要 tzinfo-data 提供时区库
+gem "tzinfo"
+gem "tzinfo-data", platforms: [:mingw, :x64_mingw, :mswin]
+
+# _config.yml 里 kramdown.input 设为 GFM，需要这个解析器
+gem "kramdown-parser-gfm"
+
+# jekyll serve --watch / --livereload 需要
+gem "jekyll-watch"
+gem "em-websocket"
+
 # If you have any plugins, put them here!
 group :jekyll_plugins do
   # gem "jekyll-archives"
   gem "jekyll-feed"
-  gem 'jekyll-sitemap'
-  gem 'hawkins'
+  gem "jekyll-sitemap"
+  gem "jekyll-paginate"
+  gem "jekyll-redirect-from"
+  gem "jekyll-gist"
+  gem "hawkins"
 end

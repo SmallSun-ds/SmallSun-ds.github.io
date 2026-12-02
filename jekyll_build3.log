@@ -1,9 +1,0 @@
-Configuration file: D:/PostGraduate/personal_website/dongsheng.github.io/_config.yml
-To use retry middleware with Faraday v2.0+, install `faraday-retry` gem
-            Source: D:/PostGraduate/personal_website/dongsheng.github.io
-       Destination: D:/PostGraduate/personal_website/dongsheng.github.io/_site
- Incremental build: disabled. Enable with --incremental
-      Generating... 
-       Jekyll Feed: Generating feed for posts
-                    done in 3.998 seconds.
- Auto-regeneration: disabled. Use --watch to enable.
