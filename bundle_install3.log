@@ -1,0 +1,241 @@
+Running `bundle install --verbose` with bundler 2.5.22
+Resolving dependencies because there's no lockfile
+HTTP GET https://index.rubygems.org/versions
+HTTP 206 Partial Content https://index.rubygems.org/versions
+Fetching gem metadata from https://rubygems.org/
+Looking up gems ["github-pages", "webrick", "jekyll-feed", "jekyll-sitemap", "hawkins"]
+Looking up gems ["jekyll", "addressable", "guard", "guard-livereload", "rack", "rack-livereload", "safe_yaml", "stringex", "thin", "thor", "em-websocket", "kramdown", "liquid", "maruku", "rdiscount", "redcarpet", "RedCloth", "jekyll-mentions", "jekyll-redirect-from", "jemoji", "jekyll-coffeescript", "jekyll-sass-converter", "pygments.rb", "github-pages-health-check", "mercenary", "terminal-table", "jekyll-gist", "jekyll-paginate", "jekyll-seo-tag", "jekyll-textile-converter", "rouge", "jekyll-github-metadata", "listen", "activesupport", "minima", "jekyll-swiss", "jekyll-avatar", "jekyll-relative-links", "jekyll-default-layout", "jekyll-optional-front-matter", "jekyll-readme-index", "jekyll-theme-primer", "jekyll-titles-from-headings", "jekyll-theme-architect", "jekyll-theme-cayman", "jekyll-theme-dinky", "jekyll-theme-hacker", "jekyll-theme-leap-day", "jekyll-theme-merlot", "jekyll-theme-midnight", "jekyll-theme-minimal", "jekyll-theme-modernist", "jekyll-theme-slate", "jekyll-theme-tactile", "jekyll-theme-time-machine", "nokogiri", "jekyll-remote-theme", "jekyll-commonmark-ghpages", "kramdown-parser-gfm", "jekyll-include-cache"]
+Looking up gems ["rake", "rspec", "public_suffix", "daemons", "eventmachine", "logger", "json", "classifier", "directory_watcher", "open4", "albino", "commander", "colorator", "toml", "sass", "jekyll-watch", "classifier-reborn", "pathutil", "i18n", "csv", "base64", "growl", "libnotify", "rb-inotify", "sys-uname", "bundler", "open_gem", "ffi", "lumberjack", "pry", "formatador", "nenv", "notiffany", "shellany", "ostruct", "psych", "multi_json", "guard-compat", "rexml", "hoe", "bigdecimal", "strscan", "http_parser.rb", "syntax", "html-pipeline", "gemoji", "coffee-script", "coffee-script-source", "sassc", "sass-embedded", "rubypython", "posix-spawn", "yajl-ruby", "net-dns", "typhoeus", "octokit", "dnsruby", "unicode-display_width", "rb-fchange", "rb-fsevent", "rb-kqueue", "celluloid", "celluloid-io", "ruby_dep", "builder", "memcache-client", "tzinfo", "minitest", "thread_safe", "concurrent-ruby", "method_source", "zeitwerk", "connection_pool", "drb", "mutex_m", "securerandom", "benchmark", "uri", "rubyzip", "openssl", "commonmarker", "jekyll-commonmark", "weakling", "mini_portile", "mini_portile2", "pkg-config", "racc"]
+Looking up gems ["stemmer", "fast-stemmer", "mathn", "matrix", "rspec-core", "rspec-expectations", "rspec-mocks", "parslet", "highline", "forwardable-extended", "stringio", "sass-listen", "memoist", "memoist3", "win32ole", "launchy", "reline", "jar-dependencies", "date", "rubyforge", "RubyInline", "gemcutter", "ruby_parser", "coderay", "win32console", "yard", "slop", "spoon", "escape_utils", "github-linguist", "github-markdown", "rinku", "sanitize", "selma", "execjs", "blankslate", "mime-types", "ethon", "simpleidn", "unicode-emoji", "win32-api", "faraday", "faraday_middleware", "hashie", "multi_xml", "rash", "netrc", "sawyer", "timers", "facter", "celluloid-essentials", "celluloid-extras", "celluloid-fsm", "celluloid-pool", "celluloid-supervision", "dotenv", "rspec-logsplit", "nio4r", "ZenTest", "atomic", "prism", "ruby2_keywords", "functional-ruby", "ref", "ipaddr", "jruby-openssl", "net-ftp", "ruby-enum", "rb_sys", "google-protobuf"]
+HTTP GET https://index.rubygems.org/info/ruby_parser
+HTTP 200 OK https://index.rubygems.org/info/ruby_parser
+Looking up gems ["cmath", "termios", "abbrev", "ruby-maven", "diff-lcs", "rspec-support", "configuration", "childprocess", "json_pure", "io-console", "net-scp", "erubis", "hpricot", "htmlentities", "crass", "nokogumbo", "mime-types-data", "unf", "charlock_holmes", "rugged", "mini_mime", "cgi", "unicode-version", "test-unit", "oauth2", "roauth", "multipart-post", "faraday-net_http", "faraday-excon", "faraday-net_http_persistent", "faraday-em_http", "faraday-em_synchrony", "faraday-httpclient", "faraday-patron", "faraday-rack", "faraday-multipart", "faraday-retry", "uri_template", "hitimes", "celluloid-gems", "coveralls", "rubocop", "dotenv-deployment", "CFPropertyList", "sys-admin", "win32-dir", "windows-api", "windows-pr", "win32-security", "hocon", "sys-filesystem", "bouncy-castle-java", "net-protocol", "time", "rake-compiler-dock", "ffi-compiler", "ParseTree", "sexp_processor"]
+HTTP GET https://index.rubygems.org/info/json_pure
+HTTP GET https://index.rubygems.org/info/diff-lcs
+HTTP GET https://index.rubygems.org/info/rspec-support
+HTTP GET https://index.rubygems.org/info/io-console
+HTTP GET https://index.rubygems.org/info/configuration
+HTTP GET https://index.rubygems.org/info/net-scp
+HTTP GET https://index.rubygems.org/info/childprocess
+HTTP GET https://index.rubygems.org/info/hpricot
+HTTP GET https://index.rubygems.org/info/cmath
+HTTP GET https://index.rubygems.org/info/ruby-maven
+HTTP GET https://index.rubygems.org/info/termios
+HTTP GET https://index.rubygems.org/info/erubis
+HTTP GET https://index.rubygems.org/info/abbrev
+HTTP GET https://index.rubygems.org/info/htmlentities
+HTTP GET https://index.rubygems.org/info/nokogumbo
+HTTP GET https://index.rubygems.org/info/rugged
+HTTP GET https://index.rubygems.org/info/unf
+HTTP GET https://index.rubygems.org/info/charlock_holmes
+HTTP GET https://index.rubygems.org/info/mime-types-data
+HTTP GET https://index.rubygems.org/info/crass
+HTTP 200 OK https://index.rubygems.org/info/net-scp
+HTTP GET https://index.rubygems.org/info/mini_mime
+HTTP 200 OK https://index.rubygems.org/info/configuration
+HTTP GET https://index.rubygems.org/info/cgi
+HTTP 200 OK https://index.rubygems.org/info/cgi
+HTTP GET https://index.rubygems.org/info/unicode-version
+HTTP 200 OK https://index.rubygems.org/info/unicode-version
+HTTP GET https://index.rubygems.org/info/test-unit
+HTTP 200 OK https://index.rubygems.org/info/mini_mime
+HTTP GET https://index.rubygems.org/info/oauth2
+HTTP 200 OK https://index.rubygems.org/info/diff-lcs
+HTTP GET https://index.rubygems.org/info/roauth
+HTTP 200 OK https://index.rubygems.org/info/htmlentities
+HTTP GET https://index.rubygems.org/info/multipart-post
+HTTP 200 OK https://index.rubygems.org/info/oauth2
+HTTP GET https://index.rubygems.org/info/faraday-net_http
+HTTP 200 OK https://index.rubygems.org/info/json_pure
+HTTP GET https://index.rubygems.org/info/faraday-excon
+HTTP 200 OK https://index.rubygems.org/info/test-unit
+HTTP GET https://index.rubygems.org/info/faraday-net_http_persistent
+HTTP 200 OK https://index.rubygems.org/info/roauth
+HTTP GET https://index.rubygems.org/info/faraday-em_http
+HTTP 200 OK https://index.rubygems.org/info/charlock_holmes
+HTTP GET https://index.rubygems.org/info/faraday-em_synchrony
+HTTP 200 OK https://index.rubygems.org/info/io-console
+HTTP GET https://index.rubygems.org/info/faraday-httpclient
+HTTP 200 OK https://index.rubygems.org/info/childprocess
+HTTP GET https://index.rubygems.org/info/faraday-patron
+HTTP 200 OK https://index.rubygems.org/info/faraday-em_synchrony
+HTTP GET https://index.rubygems.org/info/faraday-rack
+HTTP 200 OK https://index.rubygems.org/info/faraday-em_http
+HTTP 200 OK https://index.rubygems.org/info/termios
+HTTP GET https://index.rubygems.org/info/faraday-multipart
+HTTP GET https://index.rubygems.org/info/faraday-retry
+HTTP 200 OK https://index.rubygems.org/info/faraday-rack
+HTTP GET https://index.rubygems.org/info/uri_template
+HTTP 200 OK https://index.rubygems.org/info/faraday-patron
+HTTP 200 OK https://index.rubygems.org/info/uri_template
+HTTP GET https://index.rubygems.org/info/hitimes
+HTTP GET https://index.rubygems.org/info/coveralls
+HTTP 200 OK https://index.rubygems.org/info/faraday-net_http_persistent
+HTTP 200 OK https://index.rubygems.org/info/faraday-multipart
+HTTP GET https://index.rubygems.org/info/rubocop
+HTTP GET https://index.rubygems.org/info/dotenv-deployment
+HTTP 200 OK https://index.rubygems.org/info/ruby-maven
+HTTP GET https://index.rubygems.org/info/CFPropertyList
+HTTP 200 OK https://index.rubygems.org/info/hitimes
+HTTP 200 OK https://index.rubygems.org/info/faraday-excon
+HTTP GET https://index.rubygems.org/info/sys-admin
+HTTP GET https://index.rubygems.org/info/win32-dir
+HTTP 200 OK https://index.rubygems.org/info/win32-dir
+HTTP GET https://index.rubygems.org/info/windows-api
+HTTP 200 OK https://index.rubygems.org/info/nokogumbo
+HTTP GET https://index.rubygems.org/info/windows-pr
+HTTP 200 OK https://index.rubygems.org/info/faraday-httpclient
+HTTP GET https://index.rubygems.org/info/win32-security
+HTTP 200 OK https://index.rubygems.org/info/CFPropertyList
+HTTP GET https://index.rubygems.org/info/hocon
+HTTP 200 OK https://index.rubygems.org/info/multipart-post
+HTTP GET https://index.rubygems.org/info/sys-filesystem
+HTTP 200 OK https://index.rubygems.org/info/faraday-net_http
+HTTP GET https://index.rubygems.org/info/bouncy-castle-java
+HTTP 200 OK https://index.rubygems.org/info/win32-security
+HTTP GET https://index.rubygems.org/info/net-protocol
+HTTP 200 OK https://index.rubygems.org/info/hocon
+HTTP 200 OK https://index.rubygems.org/info/rugged
+HTTP GET https://index.rubygems.org/info/time
+HTTP GET https://index.rubygems.org/info/rake-compiler-dock
+HTTP 200 OK https://index.rubygems.org/info/time
+HTTP 200 OK https://index.rubygems.org/info/rake-compiler-dock
+HTTP GET https://index.rubygems.org/info/ffi-compiler
+HTTP GET https://index.rubygems.org/info/ParseTree
+HTTP 200 OK https://index.rubygems.org/info/sys-filesystem
+HTTP GET https://index.rubygems.org/info/sexp_processor
+HTTP 200 OK https://index.rubygems.org/info/rubocop
+HTTP 200 OK https://index.rubygems.org/info/ParseTree
+HTTP 200 OK https://index.rubygems.org/info/ffi-compiler
+HTTP 200 OK https://index.rubygems.org/info/faraday-retry
+HTTP 200 OK https://index.rubygems.org/info/windows-api
+HTTP 200 OK https://index.rubygems.org/info/sexp_processor
+HTTP 200 OK https://index.rubygems.org/info/windows-pr
+HTTP 200 OK https://index.rubygems.org/info/bouncy-castle-java
+HTTP 200 OK https://index.rubygems.org/info/net-protocol
+HTTP 200 OK https://index.rubygems.org/info/unf
+HTTP 200 OK https://index.rubygems.org/info/dotenv-deployment
+HTTP 200 OK https://index.rubygems.org/info/sys-admin
+HTTP 200 OK https://index.rubygems.org/info/cmath
+HTTP 200 OK https://index.rubygems.org/info/coveralls
+HTTP 200 OK https://index.rubygems.org/info/crass
+Gem::Net::OpenTimeout: Gem::Net::OpenTimeout
+C:/Ruby33-x64/lib/ruby/3.3.0/rubygems/vendor/net-protocol/lib/net/protocol.rb:43:in `ssl_socket_connect'
+  C:/Ruby33-x64/lib/ruby/3.3.0/rubygems/vendor/net-http/lib/net/http.rb:1674:in `connect'
+  C:/Ruby33-x64/lib/ruby/3.3.0/rubygems/vendor/net-http/lib/net/http.rb:1580:in `do_start'
+  C:/Ruby33-x64/lib/ruby/3.3.0/rubygems/vendor/net-http/lib/net/http.rb:1575:in `start'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/vendor/net-http-persistent/lib/net/http/persistent.rb:685:in `start'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/vendor/net-http-persistent/lib/net/http/persistent.rb:615:in `connection_for'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/vendor/net-http-persistent/lib/net/http/persistent.rb:898:in `request'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/fetcher/downloader.rb:67:in `request'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/fetcher/downloader.rb:19:in `fetch'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/fetcher/compact_index.rb:111:in `call'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/compact_index_client/updater.rb:53:in `replace'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/compact_index_client/updater.rb:17:in `update'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/compact_index_client/cache.rb:80:in `fetch'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/compact_index_client/cache.rb:33:in `info'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/compact_index_client/parser.rb:42:in `info'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/compact_index_client.rb:79:in `info'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/fetcher/compact_index.rb:76:in `block in fetch_gem_infos'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/fetcher/compact_index.rb:85:in `block in in_parallel'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/worker.rb:62:in `apply_func'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/worker.rb:57:in `block in process_queue'
+  <internal:kernel>:187:in `loop'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/worker.rb:54:in `process_queue'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/worker.rb:90:in `block (2 levels) in create_threads'
+Gem::Net::OpenTimeout: Gem::Net::OpenTimeout
+C:/Ruby33-x64/lib/ruby/3.3.0/rubygems/vendor/net-protocol/lib/net/protocol.rb:43:in `ssl_socket_connect'
+  C:/Ruby33-x64/lib/ruby/3.3.0/rubygems/vendor/net-http/lib/net/http.rb:1674:in `connect'
+  C:/Ruby33-x64/lib/ruby/3.3.0/rubygems/vendor/net-http/lib/net/http.rb:1580:in `do_start'
+  C:/Ruby33-x64/lib/ruby/3.3.0/rubygems/vendor/net-http/lib/net/http.rb:1575:in `start'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/vendor/net-http-persistent/lib/net/http/persistent.rb:685:in `start'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/vendor/net-http-persistent/lib/net/http/persistent.rb:615:in `connection_for'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/vendor/net-http-persistent/lib/net/http/persistent.rb:898:in `request'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/fetcher/downloader.rb:67:in `request'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/fetcher/downloader.rb:19:in `fetch'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/fetcher/compact_index.rb:111:in `call'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/compact_index_client/updater.rb:53:in `replace'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/compact_index_client/updater.rb:17:in `update'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/compact_index_client/cache.rb:80:in `fetch'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/compact_index_client/cache.rb:33:in `info'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/compact_index_client/parser.rb:42:in `info'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/compact_index_client.rb:79:in `info'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/fetcher/compact_index.rb:76:in `block in fetch_gem_infos'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/fetcher/compact_index.rb:85:in `block in in_parallel'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/worker.rb:62:in `apply_func'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/worker.rb:57:in `block in process_queue'
+  <internal:kernel>:187:in `loop'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/worker.rb:54:in `process_queue'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/worker.rb:90:in `block (2 levels) in create_threads'
+Bundler::HTTPError: Network error while fetching https://index.rubygems.org/info/mime-types-data (Gem::Net::OpenTimeout)
+C:/Ruby33-x64/lib/ruby/3.3.0/bundler/fetcher/downloader.rb:76:in `rescue in request'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/fetcher/downloader.rb:55:in `request'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/fetcher/downloader.rb:19:in `fetch'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/fetcher/compact_index.rb:111:in `call'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/compact_index_client/updater.rb:53:in `replace'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/compact_index_client/updater.rb:17:in `update'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/compact_index_client/cache.rb:80:in `fetch'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/compact_index_client/cache.rb:33:in `info'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/compact_index_client/parser.rb:42:in `info'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/compact_index_client.rb:79:in `info'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/fetcher/compact_index.rb:76:in `block in fetch_gem_infos'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/fetcher/compact_index.rb:85:in `block in in_parallel'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/worker.rb:62:in `apply_func'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/worker.rb:57:in `block in process_queue'
+  <internal:kernel>:187:in `loop'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/worker.rb:54:in `process_queue'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/worker.rb:90:in `block (2 levels) in create_threads'
+Query List: ["github-pages", "webrick", "jekyll-feed", "jekyll-sitemap", "hawkins"]
+Query Gemcutter Dependency Endpoint API: github-pages,webrick,jekyll-feed,jekyll-sitemap,hawkins
+HTTP GET https://index.rubygems.org/api/v1/dependencies?gems=github-pages%2Chawkins%2Cjekyll-feed%2Cjekyll-sitemap%2Cwebrick
+HTTP 404 Not Found https://index.rubygems.org/api/v1/dependencies?gems=github-pages%2Chawkins%2Cjekyll-feed%2Cjekyll-sitemap%2Cwebrick
+could not fetch from the dependency API, trying the full index
+HTTP 200 OK https://index.rubygems.org/info/abbrev
+Gem::Net::OpenTimeout: Gem::Net::OpenTimeout
+C:/Ruby33-x64/lib/ruby/3.3.0/rubygems/vendor/net-protocol/lib/net/protocol.rb:43:in `ssl_socket_connect'
+  C:/Ruby33-x64/lib/ruby/3.3.0/rubygems/vendor/net-http/lib/net/http.rb:1674:in `connect'
+  C:/Ruby33-x64/lib/ruby/3.3.0/rubygems/vendor/net-http/lib/net/http.rb:1580:in `do_start'
+  C:/Ruby33-x64/lib/ruby/3.3.0/rubygems/vendor/net-http/lib/net/http.rb:1575:in `start'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/vendor/net-http-persistent/lib/net/http/persistent.rb:685:in `start'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/vendor/net-http-persistent/lib/net/http/persistent.rb:615:in `connection_for'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/vendor/net-http-persistent/lib/net/http/persistent.rb:898:in `request'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/fetcher/downloader.rb:67:in `request'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/fetcher/downloader.rb:19:in `fetch'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/fetcher/compact_index.rb:111:in `call'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/compact_index_client/updater.rb:53:in `replace'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/compact_index_client/updater.rb:17:in `update'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/compact_index_client/cache.rb:80:in `fetch'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/compact_index_client/cache.rb:33:in `info'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/compact_index_client/parser.rb:42:in `info'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/compact_index_client.rb:79:in `info'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/fetcher/compact_index.rb:76:in `block in fetch_gem_infos'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/fetcher/compact_index.rb:85:in `block in in_parallel'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/worker.rb:62:in `apply_func'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/worker.rb:57:in `block in process_queue'
+  <internal:kernel>:187:in `loop'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/worker.rb:54:in `process_queue'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/worker.rb:90:in `block (2 levels) in create_threads'
+Gem::Net::OpenTimeout: Gem::Net::OpenTimeout
+C:/Ruby33-x64/lib/ruby/3.3.0/rubygems/vendor/net-protocol/lib/net/protocol.rb:43:in `ssl_socket_connect'
+  C:/Ruby33-x64/lib/ruby/3.3.0/rubygems/vendor/net-http/lib/net/http.rb:1674:in `connect'
+  C:/Ruby33-x64/lib/ruby/3.3.0/rubygems/vendor/net-http/lib/net/http.rb:1580:in `do_start'
+  C:/Ruby33-x64/lib/ruby/3.3.0/rubygems/vendor/net-http/lib/net/http.rb:1575:in `start'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/vendor/net-http-persistent/lib/net/http/persistent.rb:685:in `start'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/vendor/net-http-persistent/lib/net/http/persistent.rb:615:in `connection_for'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/vendor/net-http-persistent/lib/net/http/persistent.rb:898:in `request'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/fetcher/downloader.rb:67:in `request'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/fetcher/downloader.rb:19:in `fetch'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/fetcher/compact_index.rb:111:in `call'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/compact_index_client/updater.rb:53:in `replace'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/compact_index_client/updater.rb:17:in `update'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/compact_index_client/cache.rb:80:in `fetch'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/compact_index_client/cache.rb:33:in `info'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/compact_index_client/parser.rb:42:in `info'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/compact_index_client.rb:79:in `info'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/fetcher/compact_index.rb:76:in `block in fetch_gem_infos'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/fetcher/compact_index.rb:85:in `block in in_parallel'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/worker.rb:62:in `apply_func'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/worker.rb:57:in `block in process_queue'
+  <internal:kernel>:187:in `loop'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/worker.rb:54:in `process_queue'
+  C:/Ruby33-x64/lib/ruby/3.3.0/bundler/worker.rb:90:in `block (2 levels) in create_threads'

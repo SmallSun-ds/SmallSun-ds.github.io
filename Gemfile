@@ -23,6 +23,10 @@ gem "github-pages", group: :jekyll_plugins
 # Ruby 3.x 起 webrick 不再随标准库分发，livereload / jekyll serve 需要它
 gem "webrick", "~> 1.8"
 
+# 旧 lock 里的 nokogiri 1.13.3 需要用 GCC 16 从源码编译 libiconv，编译不过；
+# 1.16 起官方提供 x64-mingw-ucrt 预编译包，直接跳过编译
+gem "nokogiri", ">= 1.16.0"
+
 # If you have any plugins, put them here!
 group :jekyll_plugins do
   # gem "jekyll-archives"
