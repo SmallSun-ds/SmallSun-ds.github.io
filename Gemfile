@@ -16,7 +16,12 @@ gem "github-pages", group: :jekyll_plugins
 
 # gem "jekyll"
 
-gem "wdm", "~> 0.1.0" if Gem.win_platform?
+# wdm 0.1.1 无法在 Ruby 3.3 上编译（rb_thread_call_without_gvl 声明缺失），
+# 去掉后 listen 会自动回退到轮询方式监听文件变化。
+# gem "wdm", "~> 0.1.0" if Gem.win_platform?
+
+# Ruby 3.x 起 webrick 不再随标准库分发，livereload / jekyll serve 需要它
+gem "webrick", "~> 1.8"
 
 # If you have any plugins, put them here!
 group :jekyll_plugins do
