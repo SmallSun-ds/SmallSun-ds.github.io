@@ -1,16 +1,22 @@
 # main links links
 main:
-  - title: "About Me"
+  - title: "个人简介"
     url: "/#about-me"
 
-  - title: "Publications"
-    url: "/#-publications"
+  - title: "实习经历"
+    url: "/#internships"
 
-  - title: "Honors and Awards"
-    url: "/#-honors-and-awards"
+  - title: "论文发表"
+    url: "/#publications"
 
-  - title: "Educations"
-    url: "/#-educations"
+  - title: "项目经历"
+    url: "/#projects"
 
-  - title: "Academic Services"
-    url: "/#-academic-services"
+  - title: "奖项荣誉"
+    url: "/#honors"
+
+  - title: "教育经历"
+    url: "/#educations"
+
+  - title: "学生工作"
+    url: "/#student-work"

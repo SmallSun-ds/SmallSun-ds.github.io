@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "史东升"
-description              : "路漫漫其修远兮"
+# description              : "路漫漫其修远兮"
 repository               : "SmallSun-ds/SmallSun-ds.github.io"
 url                      : "https://smallsun-ds.github.io"
 google_scholar_stats_use_cdn : true
@@ -24,10 +24,10 @@ baidu_site_verification  : code-ZxFK3f4pfb
 
 # Site Author
 author:
-  name             : "Dongsheng Shi (史东升)"
+  name             : "史东升"
   avatar           : "images/sds_picture.jpg"
-  bio              : "East China Normal University"
-  location         : "Shanghai, China"
+  bio              : "华东师范大学"
+  location         : "上海，中国"
   employer         :
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=0TCajLwAAAAJ"

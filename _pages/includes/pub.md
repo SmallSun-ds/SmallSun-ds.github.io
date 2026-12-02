@@ -79,21 +79,49 @@
 }
 </style>
 
-# 📝 Publications 
+<span class='anchor' id='publications'></span>
 
-<!-- 每篇论文按下面注释里的写法添加；卡片样式（.paper-box）已保留，直接复用即可。
+# 📝 发表论文
 
-## ⚙️ 分类标题（如 Model Post-Training）
+## 📏 大语言模型评估
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/paper.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ESWA</div><img src='images/DCB.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[Paper Title](论文链接)
+[Benchmarking large language models for end-to-end clinical support in traditional chinese medicine](https://doi.org/10.1016/j.eswa.2026.132267)
 
-**Your Name**, Co-author, Co-author
+**Dongsheng Shi**, Xin Yi, Yue Li, Linlin Wang
 
 一句话介绍贡献。
 
 </div>
 </div>
--->
+
+
+## 🤖 多智能体
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AACL 2026</div><img src='images/EMR.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[EMR: Self-Evolving Medical Multi-Agent System via Experience Mining and Reuse](https://openreview.net/pdf?id=xY4wPpmbRR)
+
+**Dongsheng Shi**, Yue Li, Xin Yi, Linlin Wang
+
+一句话介绍贡献。
+
+</div>
+</div>
+
+## 🌐 网页数据提取
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">在投</div><img src='images/webparser.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[SemanticParser: A Unified Framework for Web Semantic Extraction with Hierarchical Annotation](https://openreview.net/pdf?id=ZOe4nq84E2)
+
+**Dongsheng Shi**, et al.
+
+一句话介绍贡献。
+
+</div>
+</div>
