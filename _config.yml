@@ -7,14 +7,15 @@
 
 # Site Settings
 title                    : "史东升"
-description              : "路海長，青夜曠，越過群山追斜陽♪" # "ECNU & Ant Group. <br>路海長，青夜曠，越過群山追斜陽♪"
-repository               : "TheShineyue/TheShineyue.github.io"
+description              : "路漫漫其修远兮"
+repository               : "SmallSun-ds/SmallSun-ds.github.io"
+url                      : "https://smallsun-ds.github.io"
 google_scholar_stats_use_cdn : true
 
 
 
 # google analytics
-google_analytics_id      : Tyk8UuwAAAAJ
+google_analytics_id      : 0TCajLwAAAAJ
 
 # SEO Related
 google_site_verification : b_BbOIt7d513ZXYDw-YRMicO6O5tthYiouqWDdWjGTU
@@ -23,15 +24,14 @@ baidu_site_verification  : code-ZxFK3f4pfb
 
 # Site Author
 author:
-  name             : "Yue Li (李越)"
-  avatar           : "images/android-chrome-512x512.png"
+  name             : "Dongsheng Shi (史东升)"
+  avatar           : "images/sds_picture.jpg"
   bio              : "East China Normal University"
   location         : "Shanghai, China"
   employer         :
   pubmed           : 
-  googlescholar    : "https://scholar.google.com/citations?user=Tyk8UuwAAAAJ"
-  email            : "yue_li@stu.ecnu.edu.cn"
-  researchgate     : "https://www.researchgate.net/profile/Yue-Li-534"
+  googlescholar    : "https://scholar.google.com/citations?user=0TCajLwAAAAJ"
+  email            : "dongsheng@stu.ecnu.edu.cm"
   uri              :
   bitbucket        :
   codepen          :
@@ -39,15 +39,15 @@ author:
   flickr           :
   facebook         :
   foursquare       :
-  github           : "TheShineyue"
+  github           : "SmallSun-ds"
   google_plus      :
   keybase          :
   instagram        :
   impactstory      : #"https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
   lastfm           :
   linkedin         : #"rayeren"
-  dblp             : "https://dblp.org/pid/61/500-59.html"
-  orcid            : "https://orcid.org/0009-0005-5509-2103"
+  dblp             : "https://dblp.org/pid/354/3051.html"
+  orcid            : "https://orcid.org/0009-0004-2059-5491"
   pinterest        :
   soundcloud       :
   stackoverflow    : # http://stackoverflow.com/users/123456/username
