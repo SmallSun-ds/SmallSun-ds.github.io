@@ -38,6 +38,16 @@
   font-size: 0.95em;
   text-align: justify;
 }
+.proj-item .proj-award {
+  display: inline-block;
+  margin-top: 2px;
+  padding: 1px 8px;
+  border-radius: 4px;
+  background: #fff3cd;
+  color: #8a6d1a;
+  font-size: 0.82em;
+  line-height: 1.6;
+}
 .proj-item .proj-tech {
   margin: 0;
   color: #666;
@@ -56,18 +66,42 @@
 </style>
 
 <!-- 每个项目按下面注释里的卡片格式添加：
-     项目名（可加链接）、角色/身份、时间、描述、技术栈。
-     没有技术栈时可删掉对应的 <p class="proj-tech"> 行。
+     项目名（可加链接）、角色/身份、时间、描述、技术栈、成果标签。
+     没有技术栈或成果时可删掉对应的 <p class="proj-tech"> / <span class="proj-award"> 行。
 -->
 
-<!-- 示例（去掉外层注释即可生效）：
 <div class="proj-item">
   <div class="proj-header">
-    <span class="proj-name">项目名称</span>
-    <span class="proj-role">负责人 / 核心成员</span>
-    <span class="proj-date">2025.03 – 2025.12</span>
+    <span class="proj-name">面向中药作用机制解析的大模型推理增强技术研究</span>
+    <span class="proj-role">核心成员</span>
+    <span class="proj-date">2025.11 – 2026.10</span>
   </div>
-  <p class="proj-desc">项目背景、你承担的工作、解决的问题与最终成果，一两段即可。</p>
-  <p class="proj-tech"><strong>技术栈：</strong>Python · PyTorch · SGLang · MySQL</p>
+  <p class="proj-desc">上海市科委专项。与团队协作完成项目申请书撰写；完成算法实现与实验框架搭建，为中医链路预测任务提供技术支撑。</p>
+  <p class="proj-tech"><strong>技术栈：</strong>大模型推理 · 知识图谱 · 链路预测</p>
 </div>
--->
+
+<div class="proj-item">
+  <div class="proj-header">
+    <span class="proj-name">基于多模态中医知识图谱的辅助诊疗系统</span>
+    <span class="proj-role">团队第二负责人</span>
+  </div>
+  <p class="proj-desc">国家级大学生创新训练项目。围绕多模态中医知识图谱构建辅助诊疗系统，参与系统设计与核心模块研发。</p>
+  <span class="proj-award">🏅 已获“中医辅助诊疗系统”专利</span>
+</div>
+
+<div class="proj-item">
+  <div class="proj-header">
+    <span class="proj-name">基于食疗知识图谱的小程序开发</span>
+    <span class="proj-role">核心成员</span>
+  </div>
+  <p class="proj-desc">北京林业大学暑期社会实践活动。基于食疗知识图谱开发微信小程序，实现食材与功效的关联查询与推荐。</p>
+  <span class="proj-award">🏅 社会实践三等奖</span>
+</div>
+
+<div class="proj-item">
+  <div class="proj-header">
+    <span class="proj-name">“高数解题”微信小程序</span>
+    <span class="proj-role">核心成员</span>
+  </div>
+  <p class="proj-desc">“互联网+”大学生创新创业大赛参赛项目。完成“高数解题”微信小程序的功能设计与开发。</p>
+</div>

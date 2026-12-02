@@ -92,7 +92,9 @@
 
 **Dongsheng Shi**, Xin Yi, Yue Li, Linlin Wang
 
-一句话介绍贡献。
+[**Code**](https://github.com/SmallSun-ds/TCMEval)
+
+构建动态临床评测基准，基于 205 份真实病例，借助 RAG 检索生成相似证型；设计 6 类临床误诊对抗扰，设置 5 项临床任务，搭建 GPT‑4o 自动化评分体系，并开展人机一致性元评估验证评测可靠性。
 
 </div>
 </div>
@@ -107,7 +109,9 @@
 
 **Dongsheng Shi**, Yue Li, Xin Yi, Linlin Wang
 
-一句话介绍贡献。
+[**Code**](https://github.com/SmallSun-ds/EMR_dev)
+
+构建自进化医疗多智能体系统，设计三层层级化经验库，挖掘经验实现无参数迭代，提升推理能力。
 
 </div>
 </div>
@@ -121,7 +125,7 @@
 
 **Dongsheng Shi**, et al.
 
-一句话介绍贡献。
+提出统一的网页语义抽取框架，将网页抽取建模为层级序列标注任务，设计三阶段处理流水线；构建 SemanticWebBench 评测基准与 CrawlPref 多语言偏好数据集；基于轻量 0.5B 模型实现主内容、元数据及 HTML 层级结构联合抽取，多项指标取得 SOTA，支撑大模型对齐下游任务。
 
 </div>
 </div>

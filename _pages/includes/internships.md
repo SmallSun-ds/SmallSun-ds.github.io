@@ -60,7 +60,7 @@
       <li><strong>时间：</strong>2025.10 – 2026.05</li>
       <li><strong>岗位：</strong>大模型算法实习生</li>
       <li><strong>方向：</strong>网页数据提取</li>
-      <li><strong>内容：</strong>xxxxxxxxxxxxxxx</li>
+      <li><strong>内容：</strong>提取网页信息，使用 LlamaFactory 微调模型，生产万亿级预训练和偏好数据，并产出论文一篇。</li>
     </ul>
   </div>
 </div>
@@ -75,7 +75,7 @@
       <li><strong>时间：</strong>2024.10 – 2024.12</li>
       <li><strong>岗位：</strong>NLP算法实习生</li>
       <li><strong>方向：</strong>安全大模型开发</li>
-      <li><strong>内容：</strong>xxxxxxxxxxxxxxx</li>
+      <li><strong>内容：</strong>研发安全大模型，收集与预处理安全数据集，基于 Flask 框架进行后端相关功能模块的开发。</li>
     </ul>
   </div>
 </div>
